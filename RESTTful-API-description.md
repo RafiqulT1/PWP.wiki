@@ -118,7 +118,8 @@ Authorized users will be able to call for comprehensive list of booking and view
 This function will allow users to view details of a particular booking. Each booking has a unique identifier, creating a one-to-one relationship between a booking and its detailed view.
 
 The basic architecture of our project is as follows. 
-![Basic architecture](./images/diagram.JPG)
+
+![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/diagram.jpg)
 
 ## API uses
 <details>
