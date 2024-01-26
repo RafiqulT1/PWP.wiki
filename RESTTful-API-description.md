@@ -125,13 +125,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 </details>
 
----
-
-
-
-:pencil2: *Write your text here*
-
----
+The first and probably the most obvious example of a similar, but of course much more sophisticated API is the *Hotels.com* API. 
 
 
 ## Resources allocation
