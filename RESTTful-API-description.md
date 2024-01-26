@@ -147,6 +147,6 @@ Another, a bit more relevant example considering the planned functionalities of 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|X | Rafiqul Talukder | 3.5h | 
+|"Overview", "Main concepts and relations" | Rafiqul Talukder | 3.5h | 
 |X | Piyumi Weebadu Arachchige | X | 
 |X | Julius Norrena | X |  
