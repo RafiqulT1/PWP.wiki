@@ -104,12 +104,13 @@ Modify Booking:
 This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc.
 
 Cancel Booking:
-Only authorised users will only be allowed to use this function. The authorised users can use this function to perform booking cancellations.
+Only authorized users will only be allowed to use this function. The authorized users can use this function to perform booking cancellations.
 
 View Booking List:
-Authorised users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc.
+Authorized users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc.
 
 View Booking:
+This function will allow users to view details of a particular booking. 
 
 ## API uses
 <details>
