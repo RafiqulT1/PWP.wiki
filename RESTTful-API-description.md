@@ -47,7 +47,6 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 <bloquote>
 
 Describe the API you are going to implement. Also describe the larger imaginary architecture that would exist around that API - while you do not need to implement these other components, they will be helpful in imagining context for your API. Your API will be a component that stores, and offers an interface to, some important data in the larger ecosystem. Think about a larger system, and then take out one key piece to examine - this will be your API.
-
 Describe the API briefly and comment what is the main functionality that it exposes. Focus in the API not in any specific application that is using this API. Take into account that in the end, a WEB API is an encapsulated functionality as well as the interface to access that functionality. Remember that your API is just one part of a larger machine. It does not need to do everything. There will be other components in the system to do those things. This course focuses on creating a small API in detail - thinking too big from the start will drown you in work later. 
 
 A really short version of an overview for the RESTful Web API could be: 
@@ -94,23 +93,32 @@ This section is important because it outlines the concepts that you will later i
 
 The primary features of this API includes Search Availability, Create Booking, Modify Booking, Cancel Booking, View Booking List, View Booking and more.
 
-Search Availability:
-Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc.
+* Search Availability:
 
-Create Booking:
-Users can use Create Booking functionality to start the hotel room booking process by providing mandatory essential details such as guest information, room preferences etc.
+Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc. The API may respond with a list of available rooms, establishing a one-to-many relationship between search requests and available rooms.
 
-Modify Booking:
-This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc.
+* Create Booking:
 
-Cancel Booking:
-Only authorized users will only be allowed to use this function. The authorized users can use this function to perform booking cancellations.
+Users can use Create Booking functionality to start the hotel room booking process by providing mandatory essential details such as guest information, room preferences etc. A booking is a singular entity tied to a specific user, indicating a one-to-one relationship between a user and a booking.
 
-View Booking List:
-Authorized users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc.
+* Modify Booking:
 
-View Booking:
-This function will allow users to view details of a particular booking. 
+This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc. A booking can undergo multiple modifications, creating a one-to-many relationship between a booking and its modifications.
+
+* Cancel Booking:
+
+Only authorized users will only be allowed to use this function. The authorized users can use this function to perform booking cancellations. A booking, once canceled, enters a state of non-existence, illustrating a one-to-zero-or-one relationship between a booking and its cancellation status.
+
+* View Booking List:
+
+Authorized users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc. The API responds with a collection of bookings, establishing a one-to-many relationship between a user's request and the resulting list of bookings.
+
+* View Booking:
+
+This function will allow users to view details of a particular booking. Each booking has a unique identifier, creating a one-to-one relationship between a booking and its detailed view.
+
+The basic architecture of our project is as follows. 
+![Basic architecture](./images/diagram.JPG)
 
 ## API uses
 <details>
