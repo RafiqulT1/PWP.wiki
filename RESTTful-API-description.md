@@ -107,6 +107,7 @@ Cancel Booking:
 Only authorised users will only be allowed to use this function. The authorised users can use this function to perform booking cancellations.
 
 View Booking List:
+Authorised users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc.
 
 View Booking:
 
