@@ -101,6 +101,7 @@ Create Booking:
 Users can use Create Booking functionality to start the hotel room booking process by providing mandatory essential details such as guest information, room preferences etc.
 
 Modify Booking:
+This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc.
 
 Cancel Booking:
 
