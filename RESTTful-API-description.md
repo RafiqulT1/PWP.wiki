@@ -126,9 +126,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 </details>
 
-The first and probably the most obvious example of a similar, but of course a much more sophisticated API is the *Hotels.com* API. It is a commercialized REST API that can be utilized by travel application developers and purposes such as hotel booking management. It provides an extensive accommodation database with price and availability information that can be used by clients providing their own services such as hotel reservations. The *Hotels.com* service utilizes this API, but apparently numerous other clients utilize it as well. It seems that the booking management and reservation process is provided by the client (e.g. *Hotels.com*), not the API itself. Therefore, it may be beneficial to consider a similar structure for our project as well. Needless to say, this API is a finalized commercial product, and therefore not directly comparable to the expected final result of this project.  
-
-TBD: The second and possibly more applicable API example is the *X* API.
+The first and probably the most obvious example of a similar, but of course a much more sophisticated API is the *Hotels.com* API. It is a commercialized REST API that can be utilized by travel application developers and purposes such as hotel booking management. It provides an extensive accommodation database with price and availability information that can be used by clients providing their own services such as hotel reservations. The *Hotels.com* service utilizes this API, but apparently numerous other clients utilize it as well. It seems that the booking management and reservation process is provided by the client (e.g. *Hotels.com*), not the API itself. Therefore, it may be beneficial to consider a similar structure for our project as well. Needless to say, this API is a finalized commercial product, and therefore not comparable to the expected result of this project.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
