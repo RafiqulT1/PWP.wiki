@@ -98,7 +98,7 @@ Search Availability:
 Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc.
 
 Create Booking:
-Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests is coming to stay etc.
+Users can use Create Booking functionality to start the hotel room booking process by providing mandatory essential details such as guest information, room preferences etc.
 
 Modify Booking:
 
