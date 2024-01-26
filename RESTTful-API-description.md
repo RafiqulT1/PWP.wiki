@@ -149,13 +149,13 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 </details>
 
-An obvious example of a similar, but of course a much more sophisticated API is the *Hotels.com* API. It is a commercialized REST API that can be utilized by travel application developers for purposes related to hotel booking management. It provides an extensive accommodation database with price and availability information that can be used by clients providing their own services such as hotel reservations. The *Hotels.com* service utilizes this API, but apparently other accepted clients may utilize it as well. It seems that the booking management and reservation process is provided by the client (e.g. *Hotels.com*), not the API itself. Needless to say, this API is a refined commercial product and therefore not directly comparable to the expected result of this project.
+An obvious example of a similar, but of course a much more sophisticated API is the *Hotels.com* API. It is a commercialized REST API that can be utilized by travel application developers for purposes related to hotel booking management. It provides an extensive accommodation database with price and availability information that can be used by clients providing their own services such as hotel reservations. The *Hotels.com* service utilizes this API, but apparently, other accepted clients may utilize it as well. It seems that the booking management and reservation process is provided by the client (e.g. *Hotels.com*), not the API itself. Needless to say, this API is a refined commercial product and therefore not directly comparable to the expected result of this project.
 
 Another, a bit more relevant example considering the planned functionalities of our API is the Travelport JSON Hotel API. It is a commercialized REST API that can be utilized by other developers to generate applications with practically all the essential functionalities required in the management of hotel bookings. These functionalities include search of hotels based on location, availability requests, and the management of bookings including the creation, reading, modification and cancellation of reservations. The API is used for example by the online travel agents Atrápalo and Skylord.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|"Overview", "Main concepts and relations" | Rafiqul Talukder | 3.5h | 
-|X | Piyumi Weebadu Arachchige | X | 
-|X | Julius Norrena | X |  
+|Overview, Main concepts and relations | Rafiqul Talukder | 3.5h | 
+|Part of the Main concepts and relations | Piyumi Weebadu Arachchige | 2h | 
+|API uses, Related work | Julius Norrena | 3h |  
