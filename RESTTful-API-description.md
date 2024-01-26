@@ -92,6 +92,24 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+The primary features of this API includes Search Availability, Create Booking, Modify Booking, Cancel Booking, View Booking List, View Booking and more.
+
+Search Availability:
+Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc.
+
+Create Booking:
+---
+
+Modify Booking:
+---
+
+Cancel Booking:
+---
+
+View Booking List:
+---
+
+View Booking:
 ---
 
 ## API uses
