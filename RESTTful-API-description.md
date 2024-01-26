@@ -125,7 +125,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 </details>
 
-The first and probably the most obvious example of a similar, but of course much more sophisticated API is the *Hotels.com* API. 
+The first and probably the most obvious example of a similar, but of course a much more sophisticated API is the *Hotels.com* API. It is a commercialized REST API that can be utilized by travel application developers and purposes such as hotel booking management. It provides an extensive accommodation database with price and availability information that can be used by clients providing their own services such as hotel reservations. The *Hotels.com* service utilizes this API, but apparently numerous other clients utilize it as well. It seems that the booking management and reservation process is a part of the client (e.g. *Hotels.com*), not the API.
 
 
 ## Resources allocation
