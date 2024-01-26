@@ -146,5 +146,4 @@ An obvious example of a similar, but of course a much more sophisticated API is 
 |:------: |:----------:|:----------------:|
 |X | Rafikul Talukder | X | 
 |X | Piyumi Weebadu Arachchige | X | 
-|X | Julius Norrena | X | 
-||||
+|X | Julius Norrena | X |  
