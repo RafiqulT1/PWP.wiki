@@ -104,6 +104,7 @@ Modify Booking:
 This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc.
 
 Cancel Booking:
+Only authorised users will only be allowed to use this function. The authorised users can use this function to perform booking cancellations.
 
 View Booking List:
 
