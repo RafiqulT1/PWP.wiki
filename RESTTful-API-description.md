@@ -98,19 +98,14 @@ Search Availability:
 Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc.
 
 Create Booking:
----
 
 Modify Booking:
----
 
 Cancel Booking:
----
 
 View Booking List:
----
 
 View Booking:
----
 
 ## API uses
 <details>
