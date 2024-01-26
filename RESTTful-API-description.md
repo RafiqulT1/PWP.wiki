@@ -156,6 +156,6 @@ Another, a bit more relevant example considering the planned functionalities of 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Overview, Main concepts and relations | Rafiqul Talukder | 3.5h | 
-|Part of the Main concepts and relations | Piyumi Weebadu Arachchige | 2h | 
-|API uses, Related work | Julius Norrena | 3h |  
+| Overview; Main concepts and relations | Rafiqul Talukder | 3.5h | 
+| Main concepts and relations | Piyumi Weebadu Arachchige | 2h | 
+| API uses; Related work | Julius Norrena | 3h |  
