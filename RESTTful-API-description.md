@@ -59,11 +59,9 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-The Hotel Booking Assistant RESTful API offers number of features for handling reservations of a hotel. This RESTful API facilitates smooth communication between the client and the server, which helps to implement various reservation related functionalities. Using this API users will be able to search for rooms and availabilities, as well create, modify, and cancel bookings. Viewing all the existing booking details as well as viewing specific booking details based on IDs is also possible. The API has distinct endpoints for each operation and follows RESTful principles. It requires API keys for authentication and runs in a secure environment.
- 
-This API is suitable solution for travel and hospitality industry stakeholders. It was created in response to full fill the growing need for standardized hotel reservation systems and make the reservation process easier for developers, companies, and business owner. The API is ready to serve as the backend system for any hotel booking application and can be seamlessly integrate into any larger web project.
+The project focuses on building a RESTful API for the process of hotel booking, hence the name of the project is Hotel Booking Assistant. This API is a suitable solution for travel and hospitality industry stakeholders. It was created in response to fulfill the growing need for standardized hotel reservation systems and make the reservation process easier for developers, companies, and business owners. The API is ready to serve as the backend system for any hotel booking application and can be seamlessly integrated into any larger web project.
 
-
+The Hotel Booking Assistant RESTful API offers several features for handling reservations of a hotel. This RESTful API facilitates smooth communication between the client and the server, which helps to implement various reservation-related functionalities. Using this API users will be able to search for rooms and availabilities, as well as create, modify, and cancel bookings. Viewing all the existing booking details as well as viewing specific booking details based on IDs is also possible. The API has distinct endpoints for each operation and follows RESTful principles. It requires API keys for authentication and runs in a secure environment.
 
 
 ## Main concepts and relations
@@ -73,7 +71,7 @@ This API is suitable solution for travel and hospitality industry stakeholders. 
 </summary>
 
 <bloquote>
-<strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing your resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
+<strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing the resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
 A description of the main concepts for the Forum API could be: 
 
