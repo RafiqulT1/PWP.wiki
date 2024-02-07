@@ -88,6 +88,15 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
+The main concepts of this API can be mentioned as follows.  
+
+1. **Hotel Room:** This represents a physical accommodation unit available for booking. Each room has attributes such as room type, capacity, amenities, and price.
+2. **Reservation:** The reservation represents a booking made by a customer for a specific hotel room. Each reservation includes details such as guest information, check-in/out dates, room type, and payment information. 
+3. **Availability:** This represents the availability status of hotel rooms for a given date range. It is determined based on factors such as existing reservations, room capacity, and blackout dates. 
+4. **Customer:** This concept represents an individual or entity making a reservation. Each customer has a profile containing basic information such as name, contact details, and possibly preferences. 
+5. **Booking Management:** This represents the functionality to create, modify, and cancel bookings. Users can interact with this feature to initiate, update, or cancel reservations as needed. 
+6. **Search Criteria:** This represents the parameters used to search for available hotel rooms. It includes criteria such as check-in/out dates, number of guests, preferred room type, and price range.
+
 This API has several features. One of the most basic features is that it will enable a user to search for available hotel rooms and the search engine will yields multiple available room options from database based on user’s desired date and price range. User will be select their desired room and make reservation request for the room and the API will send the request straight to the vendor.  The booking reservation can be modified and canceled afterward by an authorized customer and vendor. With the help of this API an authorized user will be able to call for reservation and customer lists based on categories from the database. Users will also be able to view particular reservation in detail which will include more information about the reservation for example room type, reservation data, payment info, customer info etc.
 
 The basic architecture of our project is as follows. 
