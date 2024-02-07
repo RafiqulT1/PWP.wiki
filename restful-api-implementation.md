@@ -23,11 +23,11 @@ In this section you must implement a RESTful API. <strong>The minimum requiremen
 ---
 <details>
 <summary>
-:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 20 points)</strong>
+:heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 21 points)</strong>
 </summary>
 
 <bloquote>
-You can get a maximum of 20 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
+You can get a maximum of 21 points after completing this section. More detailed evaluation is provided in the evaluation sheet in Lovelace.
 </bloquote>
 
 </details>
@@ -58,33 +58,6 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |Resource Name 1       |              |                      |                      |             |
 |Resource Name 2       |              |                      |                      |             |
-
-The primary features of this API includes Search Availability, Create Booking, Modify Booking, Cancel Booking, View Booking List, View Booking and more.
-
-* Search Availability:
-
-Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc. The API may respond with a list of available rooms, establishing a one-to-many relationship between search requests and available rooms.
-
-* Create Booking:
-
-Users can use Create Booking functionality to start the hotel room booking process by providing mandatory essential details such as guest information, room preferences etc. A booking is a singular entity tied to a specific user, indicating a one-to-one relationship between a user and a booking.
-
-* Modify Booking:
-
-This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc. A booking can undergo multiple modifications, creating a one-to-many relationship between a booking and its modifications.
-
-* Cancel Booking:
-
-Only authorized users will only be allowed to use this function. The authorized users can use this function to perform booking cancellations. A booking, once canceled, enters a state of non-existence, illustrating a one-to-zero-or-one relationship between a booking and its cancellation status.
-
-* View Booking List:
-
-Authorized users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc. The API responds with a collection of bookings, establishing a one-to-many relationship between a user's request and the resulting list of bookings.
-
-* View Booking:
-
-This function will allow users to view details of a particular booking. Each booking has a unique identifier, creating a one-to-one relationship between a booking and its detailed view.
-
 
 ---
 
