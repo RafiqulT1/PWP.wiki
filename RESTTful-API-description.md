@@ -90,31 +90,7 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-The primary features of this API includes Search Availability, Create Booking, Modify Booking, Cancel Booking, View Booking List, View Booking and more.
-
-* Search Availability:
-
-Users can check room availability for specific date, using different search criteria such as check-in and check-out dates, the number of guests are coming to stay etc. The API may respond with a list of available rooms, establishing a one-to-many relationship between search requests and available rooms.
-
-* Create Booking:
-
-Users can use Create Booking functionality to start the hotel room booking process by providing mandatory essential details such as guest information, room preferences etc. A booking is a singular entity tied to a specific user, indicating a one-to-one relationship between a user and a booking.
-
-* Modify Booking:
-
-This feature allows users to modify an existing booking data for example modifying the number of guests, dates and room type etc. A booking can undergo multiple modifications, creating a one-to-many relationship between a booking and its modifications.
-
-* Cancel Booking:
-
-Only authorized users will only be allowed to use this function. The authorized users can use this function to perform booking cancellations. A booking, once canceled, enters a state of non-existence, illustrating a one-to-zero-or-one relationship between a booking and its cancellation status.
-
-* View Booking List:
-
-Authorized users will be able to call for comprehensive list of booking and view key details of the bookings such as booking IDs, guest names, check-in and check-out dates etc. The API responds with a collection of bookings, establishing a one-to-many relationship between a user's request and the resulting list of bookings.
-
-* View Booking:
-
-This function will allow users to view details of a particular booking. Each booking has a unique identifier, creating a one-to-one relationship between a booking and its detailed view.
+This API has several features. One of the most basic features is that it will enable a user to search for available hotel rooms and the search engine will yields multiple available room options from database based on user’s desired date and price range. User will be select their desired room and make reservation request for the room and the API will send the request straight to the vendor.  The booking reservation can be modified and canceled afterward by an authorized customer and vendor. With the help of this API an authorized user will be able to call for reservation and customer lists based on categories from the database. Users will also be able to view particular reservation in detail which will include more information about the reservation for example room type, reservation data, payment info, customer info etc.
 
 The basic architecture of our project is as follows. 
 
