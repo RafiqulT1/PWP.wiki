@@ -105,7 +105,7 @@ This API has several features. One of the most basic features is that it will en
 
 The basic architecture of our project is as follows. 
 
-![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/diagram.jpg)
+![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/ERDiagram.jpg)
 
 ## API uses
 <details>
