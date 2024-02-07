@@ -59,7 +59,8 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-The Hotel Booking Assistant RESTful API offers number of features for handling reservations of a hotel. This RESTful API facilitates smooth communication between the client and the server, which helps to implement various reservation related functionalities. Using this API users will be able to search for rooms and availabilities, as well create, modify, and cancel bookings. Viewing all the existing booking details as well as viewing specific booking details based on IDs is also possible. The API has distinct endpoints for each operation and follows RESTful principles. It requires API keys for authentication and runs in a secure environment. 
+The Hotel Booking Assistant RESTful API offers number of features for handling reservations of a hotel. This RESTful API facilitates smooth communication between the client and the server, which helps to implement various reservation related functionalities. Using this API users will be able to search for rooms and availabilities, as well create, modify, and cancel bookings. Viewing all the existing booking details as well as viewing specific booking details based on IDs is also possible. The API has distinct endpoints for each operation and follows RESTful principles. It requires API keys for authentication and runs in a secure environment.
+ 
 This API is suitable solution for travel and hospitality industry stakeholders. It was created in response to full fill the growing need for standardized hotel reservation systems and make the reservation process easier for developers, companies, and business owner. The API is ready to serve as the backend system for any hotel booking application and can be seamlessly integrate into any larger web project.
 
 
