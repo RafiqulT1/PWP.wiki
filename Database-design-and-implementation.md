@@ -82,7 +82,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |name|String|Not nullable|The corporate name is added.|64 characters limit, Primary attribute of this model.| none|
-|price|???|??|???|???|???|
 |location |String|Not nullable|The GPS location of the hotel. This can be changed even if the name is the same.|64 character limit|none| 
 |country|String|Not nullable|Part of the address.|64 character limit|none| 
 |city|String|Not nullable|Part of the address.|64 character limit|none|
@@ -95,7 +94,37 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |number|Integer|Not nullable|The room number is unique for each hotel. |Not auto incremental|none|
 |hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
 |type|String(64)|Not nullable|Type of the room. (e.g.: Deluxe Room, Suite, Presidential Suite, Single room, Connecting rooms, Penthouse Suite, Villa, Apartment style, Minimalist Hotel rooms, Quad room, Cabana) |64 character limit|none| 
+|price|Float|Not nullable|The price of the room changes accordingly.|64 character limit|Foreign key to the table 'Hotel'| 
 |availablility|Boolean|Not nullable|This shows the availability of the requested date.|yes or no response|none|
+
+3. **Table 3: Booking** - This represents the booking reservations in the hotels. 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|booking_ref|Integer|Not nullable|The room number is unique for each booking. |Primary key|none|
+|hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
+|customer|String|None|This is a foreign attribute from 'Customer'. The attribute sets to NULL when there are no customers. |64 character limit|none| 
+|room|String|None|This is a foreign attribute from 'Room' class. The attribute sets to NULL when there are no customers.|64 character limit|none|
+|checkin-date|Date|None|Date when the customer checks into the room.|64 character limit|none|
+|checkout-date|Date|None|Date when the customer checks out of the room.|64 character limit|none|
+
+4. **Table 4: Customer** - These are the customers of hotels. 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| name     | String | Not nullable | Name of the customer| 64 character limit  | None  |
+| phone    | String | Not nullable | Phone number of the customer| 64 character limit  | None  |
+| mail     | String | Not nullable | Email address of the customer      | 64 character limit  | None  |
+| address  | String | Not nullable | Address of the customer            | 64 character limit  | None  |
+| payment  | String | Not nullable | Payment method used by the customer| 64 character limit  | None  |
+
+5. **Table 5: Admin** - This is the admin table. 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+| employee_id | String | Primary key  | Unique identifier for the management employee|                     | None|
+| hotel| String | Not nullable | Name of the hotel managed by the employee | 64 character limit  | Foreign key to the 'Hotel' table |
+| password| String | Not nullable | Password for accessing management functionalities| 64 character limit | None|
 
 
 :pencil2: *The table can have the following structure*
