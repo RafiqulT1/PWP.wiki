@@ -76,37 +76,50 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 </details>
 
 ---
+:pencil2: *The table can have the following structure*
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+||||||| 
+||||||| 
+||||||| 
+
+:pencil2: *Do not forget to include a diagram presenting the relations*
 
 1. **Table 1: Hotel** - This represents a hotel entered into the system. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|name|String|Not nullable|The corporate name is added.|64 characters limit, Primary attribute of this model.| none|
-|location |String|Not nullable|The GPS location of the hotel. This can be changed even if the name is the same.|64 character limit|none| 
-|country|String|Not nullable|Part of the address.|64 character limit|none| 
-|city|String|Not nullable|Part of the address.|64 character limit|none|
-|street|String|Not nullable|Part of the address.|64 character limit|none|
+|name|String|Not nullable|The corporate name is added.|64 characters limit, Primary attribute of this model.| None|
+|location |String|Not nullable|The GPS location of the hotel. This can be changed even if the name is the same.|64 character limit|None| 
+|country|String|Not nullable|Part of the address.|64 character limit|None| 
+|city|String|Not nullable|Part of the address.|64 character limit|None|
+|street|String|Not nullable|Part of the address.|64 character limit|None|
+
 
 2. **Table 2: Room** - This represents a room in hotels entered into the system. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|number|Integer|Not nullable|The room number is unique for each hotel. |Not auto incremental|none|
+|number|Integer|Not nullable|The room number is unique for each hotel. |Not auto incremental|None|
 |hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
-|type|String(64)|Not nullable|Type of the room. (e.g.: Deluxe Room, Suite, Presidential Suite, Single room, Connecting rooms, Penthouse Suite, Villa, Apartment style, Minimalist Hotel rooms, Quad room, Cabana) |64 character limit|none| 
+|type|String(64)|Not nullable|Type of the room. (e.g.: Deluxe Room, Suite, Presidential Suite, Single room, Connecting rooms, Penthouse Suite, Villa, Apartment style, Minimalist Hotel rooms, Quad room, Cabana) |64 character limit|None| 
 |price|Float|Not nullable|The price of the room changes accordingly.|64 character limit|Foreign key to the table 'Hotel'| 
-|availablility|Boolean|Not nullable|This shows the availability of the requested date.|yes or no response|none|
+|availablility|Boolean|Not nullable|This shows the availability of the requested date.|yes or no response|None|
+
 
 3. **Table 3: Booking** - This represents the booking reservations in the hotels. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|booking_ref|Integer|Not nullable|The room number is unique for each booking. |Primary key|none|
+|booking_ref|Integer|Not nullable|The room number is unique for each booking. |Primary key|None|
 |hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
-|customer|String|None|This is a foreign attribute from 'Customer'. The attribute sets to NULL when there are no customers. |64 character limit|none| 
-|room|String|None|This is a foreign attribute from 'Room' class. The attribute sets to NULL when there are no customers.|64 character limit|none|
-|checkin-date|Date|None|Date when the customer checks into the room.|64 character limit|none|
-|checkout-date|Date|None|Date when the customer checks out of the room.|64 character limit|none|
+|customer|String|None|This is a foreign attribute from 'Customer'. The attribute sets to NULL when there are no customers. |64 character limit|None| 
+|room|String|None|This is a foreign attribute from 'Room' class. The attribute sets to NULL when there are no customers.|64 character limit|None|
+|checkin-date|Date|None|Date when the customer checks into the room.|64 character limit|None|
+|checkout-date|Date|None|Date when the customer checks out of the room.|64 character limit|None|
+
 
 4. **Table 4: Customer** - These are the customers of hotels. 
 
@@ -118,25 +131,14 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | address  | String | Not nullable | Address of the customer            | 64 character limit  | None  |
 | payment  | String | Not nullable | Payment method used by the customer| 64 character limit  | None  |
 
+
 5. **Table 5: Admin** - This is the admin table. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| employee_id | String | Primary key  | Unique identifier for the management employee|                     | None|
+| employee_id | String | Primary key  | Unique identifier for the management employee|  | None|
 | hotel| String | Not nullable | Name of the hotel managed by the employee | 64 character limit  | Foreign key to the 'Hotel' table |
 | password| String | Not nullable | Password for accessing management functionalities| 64 character limit | None|
-
-
-:pencil2: *The table can have the following structure*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
 
 ---
 
