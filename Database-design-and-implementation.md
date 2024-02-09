@@ -77,6 +77,27 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
+1. **Table 1: Hotel** - This represents a hotel entered into the system. 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|name|String|Not nullable|The corporate name is added.|64 characters limit, Primary attribute of this model.| none|
+|price|???|??|???|???|???|
+|location |String|Not nullable|The GPS location of the hotel. This can be changed even if the name is the same.|64 character limit|none| 
+|country|String|Not nullable|Part of the address.|64 character limit|none| 
+|city|String|Not nullable|Part of the address.|64 character limit|none|
+|street|String|Not nullable|Part of the address.|64 character limit|none|
+
+2. **Table 2: Room** - This represents a room in hotels entered into the system. 
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|number|Integer|Not nullable|The room number is unique for each hotel. |Not auto incremental|none|
+|hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
+|type|String(64)|Not nullable|Type of the room. (e.g.: Deluxe Room, Suite, Presidential Suite, Single room, Connecting rooms, Penthouse Suite, Villa, Apartment style, Minimalist Hotel rooms, Quad room, Cabana) |64 character limit|none| 
+|availablility|Boolean|Not nullable|This shows the availability of the requested date.|yes or no response|none|
+
+
 :pencil2: *The table can have the following structure*
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
