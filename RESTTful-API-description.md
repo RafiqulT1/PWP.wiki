@@ -123,6 +123,8 @@ Describe at least one client and one service that could use your Web API. You mu
 
 A travel agency providing hotel booking services to its customers would certainly be a potential user of our API. For such a client, our API provides possibilities to manage hotel reservations and bookings in a centralized manner. The API would serve both the customers of the travel agency and the personnel working for it in different ways. The customers of the agency would utilize the API through the client to book accommodation, while the personnel working for the agency would utilize the API to manage their business operations. Examples of similar APIs described in *Related work* indicate that the users of such APIs would indeed be mostly travel agencies.
 
+A good example of a service that may utilize our API would be a service designed to query price and availability information of hotels for traveling purposes. Such a service would utilize not only our API, but possibly other APIs as well to compare rates and compile this information to their own customers.
+
 ## Related work
 <details>
 <summary>
