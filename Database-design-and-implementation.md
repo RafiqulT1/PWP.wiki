@@ -134,7 +134,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 The Entity-Relation diagram of the system is as follows. 
 
-![ER Diagram](https://github.com/RafiqulT1/PWP/blob/main/images/ERdiagram3.jpeg)
+![ER Diagram](https://github.com/RafiqulT1/PWP/blob/main/images/ERdiagram4.jpeg)
 
 ---
 
