@@ -100,7 +100,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |available|Boolean|Not nullable|Availability status of the room.| |
 |price|Float|Not nullable|Price of the room.| |
 |hotel|Relationship|ManyToOne relationship with Hotel|Hotel to which the room belongs.| |
-|bookings|Relationship|OneToMany relationship with Booking|Bookings associated with the room.| |
+|bookings|Relationship|ManyToMany relationship with Booking|Bookings associated with the room.| |
 
 ### Table 3: Booking
 
@@ -112,7 +112,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |customer_id|Integer|Foreign Key|ID of the customer who made the booking.| |
 |check_in|DateTime| |Check-in date and time for the booking.| |
 |check_out|DateTime| |Check-out date and time for the booking.| |
-|room|Relationship|ManyToOne relationship with Room|Room booked for the reservation.| |
+|room|Relationship|ManyToMany relationship with Room|Room booked for the reservation.| |
 |customer|Relationship|ManyToOne relationship with Customer|Customer who made the booking.| |
 
 ### Table 4: Customer
@@ -125,7 +125,17 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |mail|String(64)|Not nullable|Email address of the customer.|Maximum length: 64 characters| |
 |address|String(64)|Not nullable|Address of the customer.|Maximum length: 64 characters| |
 |payment|String(64)|Not nullable|Payment method used by the customer.|Maximum length: 64 characters| |
-|booking|String(64)|Not nullable|Booking of the customer taking from the 'Booking' table. |Maximum length: 64 characters| |
+|booking|Relationship|Not nullable|OneToMany relationship with Booking |Booking made by the customer| |
+
+### Table 5: Admin
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Primary Key, Not nullable, Auto Increment|Unique identifier for each management employee.| |
+|hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel managed by the employee.| |
+|username|String(64)|Not nullable, Unique|Username for accessing management functionalities.|Maximum length: 64 characters| |
+|password|String(64)|Not nullable|Password for accessing management functionalities.|Maximum length: 64 characters| |
+|hotel|String(64)|Relationship|ManyToOne relationship with Hotel|Hotels managed by the admin| |
 
 The Entity-Relation diagram of the system is as follows. 
 
