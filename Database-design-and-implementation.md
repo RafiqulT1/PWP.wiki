@@ -86,8 +86,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |country|String(64)|Not nullable|Country where the hotel is located.|Maximum length: 64 characters| |
 |city|String(64)|Not nullable|City where the hotel is located.|Maximum length: 64 characters| |
 |street|String(64)|Not nullable|Street address of the hotel.|Maximum length: 64 characters| |
-|rooms|Relationship|OneToMany relationship with Room|Rooms associated with the hotel.| |
-|admins|Relationship|OneToMany relationship with Admin|Admins associated with the hotel.| |
+|rooms|Relationship||Rooms associated with the hotel.|OneToMany relationship with Room |
+|admins|Relationship||Admins associated with the hotel.| OneToMany relationship with Admin|
 
 ### Table 2: Room
 
@@ -99,8 +99,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |type|String(64)|Not nullable|Type of the room (e.g., Deluxe, Suite).|Maximum length: 64 characters| |
 |available|Boolean|Not nullable|Availability status of the room.| |
 |price|Float|Not nullable|Price of the room.| |
-|hotel|Relationship|ManyToOne relationship with Hotel|Hotel to which the room belongs.| |
-|bookings|Relationship|ManyToMany relationship with Booking|Bookings associated with the room.| |
+|hotel|Relationship||Hotel to which the room belongs.|ManyToOne relationship with Hotel |
+|bookings|Relationship||Bookings associated with the room.|ManyToMany relationship with Booking |
 
 ### Table 3: Booking
 
@@ -112,8 +112,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |customer_id|Integer|Foreign Key|ID of the customer who made the booking.| |
 |check_in|DateTime| |Check-in date and time for the booking.| |
 |check_out|DateTime| |Check-out date and time for the booking.| |
-|room|Relationship|ManyToMany relationship with Room|Room booked for the reservation.| |
-|customer|Relationship|ManyToOne relationship with Customer|Customer who made the booking.| |
+|room|Relationship||Room booked for the reservation.|ManyToMany relationship with Room |
+|customer|Relationship||Customer who made the booking.|ManyToOne relationship with Customer |
 
 ### Table 4: Customer
 
@@ -125,7 +125,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |mail|String(64)|Not nullable|Email address of the customer.|Maximum length: 64 characters| |
 |address|String(64)|Not nullable|Address of the customer.|Maximum length: 64 characters| |
 |payment|String(64)|Not nullable|Payment method used by the customer.|Maximum length: 64 characters| |
-|booking|Relationship|Not nullable|OneToMany relationship with Booking |Booking made by the customer| |
+|booking|Relationship|Not nullable| |Booking made by the customer|OneToMany relationship with Booking |
 
 ### Table 5: Admin
 
@@ -135,7 +135,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel managed by the employee.| |
 |username|String(64)|Not nullable, Unique|Username for accessing management functionalities.|Maximum length: 64 characters| |
 |password|String(64)|Not nullable|Password for accessing management functionalities.|Maximum length: 64 characters| |
-|hotel|String(64)|Relationship|ManyToOne relationship with Hotel|Hotels managed by the admin| |
+|hotel|String(64)|Relationship||Hotels managed by the admin|ManyToOne relationship with Hotel |
 
 The Entity-Relation diagram of the system is as follows. 
 
