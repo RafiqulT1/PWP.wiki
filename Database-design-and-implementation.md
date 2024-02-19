@@ -75,18 +75,6 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 </details>
 
----
-:pencil2: *The table can have the following structure*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
-
 1. **Table 1: Hotel** - This represents a hotel entered into the system. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
