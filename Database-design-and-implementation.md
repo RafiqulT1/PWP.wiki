@@ -77,60 +77,55 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-1. **Table 1: Hotel** - This represents a hotel entered into the system. 
+### Table 1: Hotel
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|hotedId|Integer|Not nullable|The ID is unique for each hotel.|64 characters limit, Primary key| None|
-|name|String|Not nullable|The corporate name is added.|64 characters limit, Primary attribute of this model.| None|
-|location |String|Not nullable|The GPS location of the hotel. This can be changed even if the name is the same.|64 character limit|None| 
-|country|String|Not nullable|Part of the address.|64 character limit|None| 
-|city|String|Not nullable|Part of the address.|64 character limit|None|
-|street|String|Not nullable|Part of the address.|64 character limit|None|
+|id|Integer|Primary Key, Not nullable, Auto Increment|Unique identifier for each hotel.| |
+|name|String(64)|Not nullable, Unique|The name of the hotel.|Maximum length: 64 characters| |
+|country|String(64)|Not nullable|Country where the hotel is located.|Maximum length: 64 characters| |
+|city|String(64)|Not nullable|City where the hotel is located.|Maximum length: 64 characters| |
+|street|String(64)|Not nullable|Street address of the hotel.|Maximum length: 64 characters| |
+|rooms|Relationship|OneToMany relationship with Room|Rooms associated with the hotel.| |
+|admins|Relationship|OneToMany relationship with Admin|Admins associated with the hotel.| |
 
-
-2. **Table 2: Room** - This represents a room in hotels entered into the system. 
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|roomId|Integer|Not nullable|The room number is unique for each hotel. |Not auto incremental|None|
-|hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
-|type|String(64)|Not nullable|Type of the room. (e.g.: Deluxe Room, Suite, Presidential Suite, Single room, Connecting rooms, Penthouse Suite, Villa, Apartment style, Minimalist Hotel rooms, Quad room, Cabana) |64 character limit|None| 
-|price|Float|Not nullable|The price of the room changes accordingly.|64 character limit|Foreign key to the table 'Hotel'| 
-|availablility|Boolean|Not nullable|This shows the availability of the requested date.|yes or no response|None|
-
-
-3. **Table 3: Booking** - This represents the booking reservations in the hotels. 
+### Table 2: Room
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|bookingId|Integer|Not nullable|The room number is unique for each booking. |Primary key|None|
-|hotel |String|Not nullable|The hotel attribute from the table hotel.|Foreign key|Foreign key to the table 'Hotel'| 
-|customerId|Integer|None|This is a foreign attribute from 'Customer'. The attribute is set to NULL when there are no customers. |Foreign key|None| 
-|room|String|None|This is a foreign attribute from the 'Room' class. The attribute is set to NULL when there are no customers.|64 character limit|None|
-|checkinDate|Date|None|Date when the customer checks into the room.|64 character limit|None|
-|checkoutDate|Date|None|Date when the customer checks out of the room.|64 character limit|None|
+|id|Integer|Primary Key, Not nullable, Auto Increment|Unique identifier for each room.| |
+|hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel to which the room belongs.| |
+|number|Integer| |Room number.| |
+|type|String(64)|Not nullable|Type of the room (e.g., Deluxe, Suite).|Maximum length: 64 characters| |
+|available|Boolean|Not nullable|Availability status of the room.| |
+|price|Float|Not nullable|Price of the room.| |
+|hotel|Relationship|ManyToOne relationship with Hotel|Hotel to which the room belongs.| |
+|bookings|Relationship|OneToMany relationship with Booking|Bookings associated with the room.| |
 
-
-4. **Table 4: Customer** - These are the customers of hotels. 
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| customerId    | Integer | Not nullable | Unique ID for each customer| Primary key| None  |
-| name     | String | Not nullable | Name of the customer| 64 character limit  | None  |
-| phone    | String | Not nullable | Phone number of the customer| 64 character limit  | None  |
-| mail     | String | Not nullable | Email address of the customer| 64 character limit  | None  |
-| address  | String | Not nullable | Address of the customer | 64 character limit  | None  |
-| payment  | String | Not nullable | Payment method used by the customer| 64 character limit  | None  |
-
-
-5. **Table 5: Admin** - This is the admin table. 
+### Table 3: Booking
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| employeeId | Integer | Not nullable  | Unique identifier for the management employee| Primary key | None|
-| hotelId| Integer | Not nullable | Name of the hotel managed by the employee | 64 character limit  | Foreign key to the 'Hotel' table |
-| password| String | Not nullable | Password for accessing management functionalities| 64 character limit | None|
+|id|Integer|Primary Key, Not nullable, Auto Increment|Unique identifier for each booking.| |
+|booking_ref|Integer|Unique|Reference number for the booking.| |
+|room_id|Integer|Foreign Key, Not nullable|ID of the room booked.| |
+|customer_id|Integer|Foreign Key|ID of the customer who made the booking.| |
+|check_in|DateTime| |Check-in date and time for the booking.| |
+|check_out|DateTime| |Check-out date and time for the booking.| |
+|room|Relationship|ManyToOne relationship with Room|Room booked for the reservation.| |
+|customer|Relationship|ManyToOne relationship with Customer|Customer who made the booking.| |
+
+### Table 4: Customer
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Integer|Primary Key, Not nullable, Auto Increment|Unique identifier for each customer.| |
+|name|String(64)|Not nullable|Name of the customer.|Maximum length: 64 characters| |
+|phone|String(64)|Not nullable|Phone number of the customer.|Maximum length: 64 characters| |
+|mail|String(64)|Not nullable|Email address of the customer.|Maximum length: 64 characters| |
+|address|String(64)|Not nullable|Address of the customer.|Maximum length: 64 characters| |
+|payment|String(64)|Not nullable|Payment method used by the customer.|Maximum length: 64 characters| |
+|booking|String(64)|Not nullable|Booking of the customer taking from the 'Booking' table. |Maximum length: 64 characters| |
 
 The Entity-Relation diagram of the system is as follows. 
 
