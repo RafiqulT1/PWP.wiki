@@ -75,6 +75,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 </details>
 
+---
+
 1. **Table 1: Hotel** - This represents a hotel entered into the system. 
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
