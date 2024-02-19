@@ -120,7 +120,9 @@ Describe at least one client and one service that could use your Web API. You mu
 </bloquote>
 
 </details>
+
 ---
+
 A travel agency providing hotel booking services to its customers would certainly be a potential user of our API. For such a client, our API provides possibilities to manage hotel reservations and bookings in a centralized manner. The API would serve both the customers of the travel agency and the personnel working for it in different ways. The customers of the agency would utilize the API through the client to book accommodation, while the personnel working for the agency would utilize the API to manage their business operations. Examples of similar APIs described in *Related work* indicate that the users of such APIs would indeed be mostly travel agencies.
 
 A good example of a service that may utilize our API would be a service designed to query price and availability information of hotels for traveling purposes. Such a service would utilize not only our API, but possibly other APIs as well to compare rates and compile this information to their own customers.
@@ -138,12 +140,17 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </bloquote>
 
 </details>
+
 ---
+
 An obvious example of a similar, but of course a much more sophisticated API is the [*Hotels.com* API](https://rapidapi.com/apidojo/api/hotels4). It is a commercialized pure REST API that can be utilized by travel application developers for purposes related to hotel booking management. It provides an extensive accommodation database with price and availability information that can be used by clients providing their own services such as hotel reservations. The *Hotels.com* service utilizes this API, but apparently, other accepted clients may utilize it as well. It seems that the booking management and reservation process is provided by the client (e.g. *Hotels.com*), not the API itself. Therefore, it is a not a CRUD REST type API but instead a pure REST type API. Needless to say, this API is a refined commercial product and therefore not directly comparable to this project.
 
 Another, a bit more relevant example considering the planned functionalities of our API is the [Travelport JSON Hotel API](https://support.travelport.com/webhelp/JSONAPIs/Hotelv11/Content/Hotel11/HotelAPIs11.htm). It is a commercialized REST API that can be utilized by other developers to generate applications with practically all the essential functionalities required in the management of hotel bookings. Bookings can be created, read, updated and deleted utilizing this API, making it a CRUD REST API by type. These functionalities include search of hotels based on location, availability requests, and the management of bookings including the creation, reading, modification and cancellation of reservations. The API is used for example by the online travel agents [Atrápalo](https://www.travelport.com/customer-story/atrapalo) and [Skylord](https://www.travelport.com/customer-story/skylord).
 
 ## Resources allocation
+
+---
+
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 | Overview; Main concepts and relations | Rafiqul Talukder | 3.5h | 
