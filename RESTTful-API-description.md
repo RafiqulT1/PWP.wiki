@@ -90,24 +90,34 @@ This section is important because it outlines the concepts that you will later i
 
 The main concepts of this API can be mentioned as follows.  
 
-1. **Hotel Room:** This represents a physical accommodation unit available for booking. Each room has attributes such as room type, capacity, amenities, and price.
+1. **Hotel**:
+   - Represents a lodging establishment with a name and location details such as country, city, and street.
+   - Each hotel can have multiple rooms and administrators.
 
-2. **Reservation:** The reservation represents a booking made by a customer for a specific hotel room. Each reservation includes details such as guest information, check-in/out dates, room type, and payment information. 
+2. **Room**:
+   - Represents an individual room within a hotel, characterized by its type, availability, and price.
+   - Each room is associated with a hotel and can have multiple bookings.
 
-3. **Availability:** This represents the availability status of hotel rooms for a given date range. It is determined based on factors such as existing reservations, room capacity, and blackout dates. 
-4. **Customer:** This concept represents an individual or entity making a reservation. Each customer has a profile containing basic information such as name, contact details, and possibly preferences. 
+3. **Booking**:
+   - Represents a reservation made by a customer for a specific room at a certain time period.
+   - Each booking includes details such as check-in and check-out dates.
+   - Each booking is associated with a room and a customer.
 
-5. **Booking Management:** This represents the functionality to create, modify, and cancel bookings. Users can interact with this feature to initiate, update, or cancel reservations as needed. 
+4. **Customer**:
+   - Represents an individual or entity making a booking/reservation.
+   - Each customer has basic information such as name, phone, email, address, and payment details.
+   - Each customer can have multiple bookings.
 
-6. **Search Criteria:** This represents the parameters used to search for available hotel rooms. It includes criteria such as check-in/out dates, number of guests, preferred room type, and price range.
+5. **Admin**:
+   - Represents an administrator or staff member associated with a hotel.
+   - Each admin has a username and password for authentication purposes.
+   - Each admin is associated with a hotel.
 
 This API has several features. One of the most basic features is that it will enable a user to search for available hotel rooms and the search engine will yield multiple available room options from the database based on the user’s desired date and price range. User will select their desired room and make a reservation request for the room and the API will send the request straight to the vendor.  The booking reservation can be modified and canceled afterward by an authorized customer and vendor. With the help of this API, an authorized user will be able to call for reservations and customer lists based on categories from the database. Users will also be able to view particular reservations in detail which will include more information about the reservation for example room type, reservation data, payment info, customer info, etc.
 
-The relations between entities are as follows. Hotel to Hotel Room has a one-to-many relationship which means one hotel can have many rooms. Customer-to-reservation is having a one-to-many relationship since one customer can have multiple reservations. A hotel room to a reservation has a many-to-one relationship many reservations can be made for one hotel room. The hotel room to availability has a one-to-many relationship where one hotel room can have multiple availabilities. Reservation to booking management has a one-to-one relationship where one reservation corresponds to one booking management. From the Customer to booking management has a one-to-many relationship since one customer can have multiple booking management entries. Reservation to hotel room and availability to hotel room have Many-to-one relationships.
+The basic relations diagram of our project is as follows. As it illustrates, 1-N indicates having one-to-many relationships and vice versa. 
 
-The basic relations diagram of our project is as follows. 
-
-![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/ERDiagram.jpg)
+![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/ERDiagram5.jpeg)
 
 ## API uses
 <details>
