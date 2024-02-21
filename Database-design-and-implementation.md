@@ -92,7 +92,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Primary Key, Not nullable|Unique identifier for each room.| |
-|hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel to which the room belongs.| |
+|hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel to which the room belongs.| | Linked with Hotel table.|
 |number|Integer| |Room number.| |
 |type|String(64)|Not nullable|Type of the room (e.g., Deluxe, Suite).|Maximum length: 64 characters| |
 |available|Boolean|Not nullable|Availability status of the room.| |
@@ -103,9 +103,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Primary Key, Not nullable|Unique identifier for each booking.| |
-|booking_ref|Integer|Unique|Reference number for the booking.| |
-|room_id|Integer|Foreign Key, Not nullable|ID of the room booked.| |
-|customer_id|Integer|Foreign Key|ID of the customer who made the booking.| |
+|booking_ref|Integer|Unique|Reference number for the booking.| | Linked with Booking table. |
+|room_id|Integer|Foreign Key, Not nullable|ID of the room booked.| | Linked with Room table.|
+|customer_id|Integer|Foreign Key|ID of the customer who made the booking.| | Linked with Customer table.|
 |check_in|DateTime| |Check-in date and time for the booking.| |
 |check_out|DateTime| |Check-out date and time for the booking.| |
 
@@ -125,7 +125,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Primary Key, Not nullable|Unique identifier for each management employee.| |
-|hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel managed by the employee.| |
+|hotel_id|Integer|Foreign Key, Not nullable|ID of the hotel managed by the employee.| |Linked with Hotel table.|
 |username|String(64)|Not nullable, Unique|Username for accessing management functionalities.|Maximum length: 64 characters| |
 |password|String(64)|Not nullable|Password for accessing management functionalities.|Maximum length: 64 characters| |
 
