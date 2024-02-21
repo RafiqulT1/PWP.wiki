@@ -106,8 +106,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |booking_ref|Integer|Unique|Reference number for the booking.| | |
 |room_id|Integer| |ID of the room booked.| | Foreign Key link with Room. |
 |customer_id|Integer| |ID of the customer who made the booking.| | Foreign Key link with Customer. |
-|check_in|DateTime| |Check-in date and time for the booking.| |
-|check_out|DateTime| |Check-out date and time for the booking.| |
+|check_in| DateTime | Not nullable |Check-in date and time for the booking.| |
+|check_out| DateTime | Not nullable |Check-out date and time for the booking.| |
 |payment| String(64)|Not nullable|Payment method used by the customer.|Maximum length: 64 characters| |
 
 ### Table 4: Customer
