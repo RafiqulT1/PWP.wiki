@@ -117,7 +117,7 @@ This API has several features. One of the most basic features is that it will en
 
 The basic relations diagram of our project is as follows. As it illustrates, 1-N indicates having one-to-many relationships and vice versa. 
 
-![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/ERdiagram7.jpeg)
+![Basic architecture](https://github.com/RafiqulT1/PWP/blob/main/images/ERdiagram8.jpeg)
 
 ## API uses
 <details>
