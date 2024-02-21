@@ -125,7 +125,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|Integer|Primary Key, Not nullable|Unique identifier for each management employee.| |
-|hotel_id|Integer| |ID of the hotel managed by the employee.| | Foreign key link with Hotel. |
+|hotel_id|Integer| |ID of the hotel managed by the employee.| | Foreign Key link with Hotel. |
 |username|String(64)|Not nullable, Unique|Username for accessing management functionalities.|Maximum length: 64 characters| |
 |password|String(64)|Not nullable|Password for accessing management functionalities.|Maximum length: 64 characters| |
 
@@ -162,10 +162,6 @@ The Entity-Relation diagram of the system is as follows.
 </bloquote>
 
 </details>
-
----
-
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
 ---
 
