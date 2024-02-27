@@ -81,7 +81,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|Primary Key, Not nullable|Unique identifier for each hotel.| |
+|id|Integer|Unique, Not nullable|Unique identifier for each hotel.|Primary Key, Auto Increment| |
 |name|String(64)|Not nullable, Unique|The name of the hotel.|Maximum length: 64 characters| |
 |country|String(64)|Not nullable|Country where the hotel is located.|Maximum length: 64 characters| |
 |city|String(64)|Not nullable|City where the hotel is located.|Maximum length: 64 characters| |
@@ -91,7 +91,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|Primary Key, Not nullable|Unique identifier for each room.| |
+|id|Integer|Unique, Not nullable|Unique identifier for each room.| Primary Key, Auto Increment| |
 |hotel_id|Integer| |ID of the hotel to which the room belongs.| | Foreign Key link with Hotel. |
 |number|Integer| |Room number.| |
 |type|String(64)|Not nullable|Type of the room (e.g., Single, Double, Suite).|Maximum length: 64 characters| |
@@ -102,8 +102,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|Primary Key, Not nullable|Unique identifier for each booking.| |
-|booking_ref|Integer|Unique|Reference number for the booking.| | |
+|booking_id|Integer|Unique, Not nullable|Reference number for the booking.|Primary Key, Auto Increment| |
 |room_id|Integer| |ID of the room booked.| | Foreign Key link with Room. |
 |customer_id|Integer| |ID of the customer who made the booking.| | Foreign Key link with Customer. |
 |check_in| DateTime | Not nullable |Check-in date and time for the booking.| |
@@ -114,7 +113,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|Primary Key, Not nullable|Unique identifier for each customer.| |
+|id|Integer|Unique, Not nullable|Unique identifier for each customer.|Primary Key, Auto Increment| |
 |name|String(64)|Not nullable|Name of the customer.|Maximum length: 64 characters| |
 |phone|String(64)|Not nullable|Phone number of the customer.|Maximum length: 64 characters| |
 |mail|String(64)|Not nullable|Email address of the customer.|Maximum length: 64 characters| |
@@ -124,7 +123,7 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Integer|Primary Key, Not nullable|Unique identifier for each management employee.| |
+|id|Integer|Unique, Not nullable|Unique identifier for each management employee.|Primary Key, Auto Increment| |
 |hotel_id|Integer| |ID of the hotel managed by the employee.| | Foreign Key link with Hotel. |
 |username|String(64)|Not nullable, Unique|Username for accessing management functionalities.|Maximum length: 64 characters| |
 |password|String(64)|Not nullable|Password for accessing management functionalities.|Maximum length: 64 characters| |
