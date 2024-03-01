@@ -164,7 +164,7 @@ The Entity-Relation diagram of the system is as follows.
 
 ---
 
-The code repository is added [here.](db)
+The code repository is added [here.](https://github.com/RafiqulT1/PWP/tree/main/db)
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
