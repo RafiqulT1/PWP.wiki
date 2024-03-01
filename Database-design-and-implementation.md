@@ -169,8 +169,8 @@ The code repository is added [here.](https://github.com/RafiqulT1/PWP/tree/main/
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Database design|Piyumi Weebadu Arachchige|3h| 
+|Database design & implementation||| 
+|Database design & implementation||| 
 |||| 
 |||| 
