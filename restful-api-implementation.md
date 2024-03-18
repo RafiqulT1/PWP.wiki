@@ -272,6 +272,7 @@ The authentication scheme relies on API keys and username/password credentials f
 * All API endpoints require the inclusion of an API key (`Hotels-Api-Key`) in the request headers for authentication.
 
 |Resource|Method|Authetication type used|
+|--------|-------|----------|
 |CustomerCollection|POST|any_admin|
 | CustomerItem | GET, ,DELETE, PUT | customer_admin |
 | RoomCollection | GET | any_admin |
@@ -279,9 +280,9 @@ The authentication scheme relies on API keys and username/password credentials f
 | BookingItem | PUT | new_booking_admin |
 |BookingItem | GET, DELETE  | booking_specific_admin |
 
-     - API keys provide a secure means of authenticating and authorizing API access for clients.
-     - Requiring API keys ensures that only authorized users and administrators can interact with the API endpoints.
-     - API keys add an additional layer of security by allowing administrators to monitor and control access to the API.
+- API keys provide a secure means of authenticating and authorizing API access for clients.
+- Requiring API keys ensures that only authorized users and administrators can interact with the API endpoints.
+- API keys add an additional layer of security by allowing administrators to monitor and control access to the API.
 
 By implementing a combination of API key authentication and username/password authentication, the API ensures secure access to its resources while enabling fine-grained control over user and administrator permissions. 
 
