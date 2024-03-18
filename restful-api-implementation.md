@@ -154,16 +154,20 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-The API is adhered to the REST principles such as the client-server architecture, statelessness, addressability, and uniform interface.
+The API adheres to the REST principles such as the client-server architecture, statelessness, addressability, and uniform interface.
+
+The API separates client and server concerns which indicates that the clients interact with the server via HTTP requests, and the server processes these requests and sends appropriate responses.
 
 The addressability is achieved by uniquely identifying each resource in the API by a URI (Uniform Resource Identifier), which allows clients to access, manipulate, and interact with the resources. The examples are: 
 * The **CustomerCollection** resource is accessible via the URI _**/api/customers/**_, allowing clients to perform operations related to customers, such as creating new customers.
 * The **BookingItem** resource can be accessed at _**/api/bookings/<<booking:booking>>/**_, where _<booking:booking>_ represents a specific booking identified by its booking reference. This allows clients to retrieve, modify, or delete a specific booking.
 
-The API provides a consistent and predictable interface for interacting with resources, regardless of the type of resource or its state achieving the uniform interface principle in REST architecture. . This uniformity simplifies client-server interactions and promotes scalability. Some of the examples of how the uniform interface are as folles.
+In the case of a uniform interface, this API provides a consistent and predictable interface for interacting with resources, regardless of the type of resource or its state. This uniformity simplifies client-server interactions and it improves the scalability of the system. 
 
-HTTP methods such as GET, POST, P* UT, and DELETE are used consistently across different resources to perform CRUD (Create, Read, Update, Delete) operations.
-For instance, a POST request to /api/customers/ creates a new customer, while a PUT request to /api/bookings/<<booking:booking>>/ modifies an existing booking.
+The API does not maintain a client state between requests, which means each request from a client must contain all the necessary information for the server to fulfill it. The API needs to be provided with the details each time it gets a request. This promotes reliability, and simplicity in the server implementation. Examples of the statelessness are: 
+
+* Authentication is performed on each request using API keys provided in the request headers, ensuring that the server does not rely on previous interactions to determine the client's identity or permissions.
+* Each request to modify or retrieve a resource includes all the required parameters or identifiers in the request itself, rather than relying on server-side sessions or stored states.
 
 ---
 
@@ -192,7 +196,11 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+In this API, two URL converters are defined as `CustomerConverter` and `BookingConverter`. These converters are used to handle URL parameters related to customers and bookings, respectively. 
+
+1. The **CustomerConverter** is used for URL parameters related to customers. It converts the customer ID from the URL string to a `Customer` object by querying the database for the corresponding customer record. This converter is utilized in the route for accessing a specific customer (`CustomerItem`) via their ID in the URL. The endpoint defined for this URL is as `http://localhost:3000/api/customers/<<customer:customer>>/`.
+
+2. The **BookingConverter** is used for URL parameters related to bookings. It converts the booking reference from the URL string to a `Booking` object by querying the database for the corresponding booking record. This converter is utilized in the route for accessing a specific booking (`BookingItem`) via its booking reference in the URL. The endpoint is, `http://localhost:3000/api/bookings/<<booking:booking>>/`.
 
 ---
 
