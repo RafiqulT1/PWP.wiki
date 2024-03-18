@@ -57,10 +57,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 | CustomerCollection  | http://localhost:3000/api/customers/  |  This resource gives the collection of customers who have reserved any room.  | POST | Yes            |
-| CustomerItem       | http://localhost:3000/api/customers/<customer:customer>/             |                     This resource represents a specific customer who has made a reservation. |            GET, PUT, DELETE          |       Yes      |
-| RoomCollection       | http://localhost:3000/api/rooms/<string:country>/<string:city>/             |   This resource provides information about available rooms in a specific country and city.                   |             GET         | Yes            |
+| CustomerItem       | http://localhost:3000/api/customers/<<customer:customer>>/             |                     This resource represents a specific customer who has made a reservation. |            GET, PUT, DELETE          |       Yes      |
+| RoomCollection       | http://localhost:3000/api/rooms/<<string:country>>/<<string:city>>/             |   This resource provides information about available rooms in a specific country and city.                   |             GET         | Yes            |
 | BookingCollection       | http://localhost:3000/api/bookings/             |  This resource allows the creation of new bookings.                    |    POST                  |         Yes    |
-| BookingItem       | http://localhost:3000/api/bookings/<booking:booking>/             | This resource represents a specific booking made by a customer.                     | GET, PUT, DELETE                     |  Yes           |
+| BookingItem       | http://localhost:3000/api/bookings/<<booking:booking>>/             | This resource represents a specific booking made by a customer.                     | GET, PUT, DELETE                     |  Yes           |
 | ApiKeyCollection |  http://localhost:3000/api/keys/            |  This resource handles the creation of API keys for admins.                    |   POST                   |      Yes       |
 ---
 
@@ -154,7 +154,16 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+The API is adhered to the REST principles such as the client-server architecture, statelessness, addressability, and uniform interface.
+
+The addressability is achieved by uniquely identifying each resource in the API by a URI (Uniform Resource Identifier), which allows clients to access, manipulate, and interact with the resources. The examples are: 
+* The **CustomerCollection** resource is accessible via the URI _**/api/customers/**_, allowing clients to perform operations related to customers, such as creating new customers.
+* The **BookingItem** resource can be accessed at _**/api/bookings/<<booking:booking>>/**_, where _<booking:booking>_ represents a specific booking identified by its booking reference. This allows clients to retrieve, modify, or delete a specific booking.
+
+The API provides a consistent and predictable interface for interacting with resources, regardless of the type of resource or its state achieving the uniform interface principle in REST architecture. . This uniformity simplifies client-server interactions and promotes scalability. Some of the examples of how the uniform interface are as folles.
+
+HTTP methods such as GET, POST, P* UT, and DELETE are used consistently across different resources to perform CRUD (Create, Read, Update, Delete) operations.
+For instance, a POST request to /api/customers/ creates a new customer, while a PUT request to /api/bookings/<<booking:booking>>/ modifies an existing booking.
 
 ---
 
