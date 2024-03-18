@@ -52,8 +52,6 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 ---
 
-:pencil2: *List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning*
-
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 | CustomerCollection  | `http://localhost:3000/api/customers/`  |  This resource gives the collection of customers who have reserved any room.  | POST | Yes            |
@@ -156,18 +154,18 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 The API adheres to the REST principles such as the client-server architecture, statelessness, addressability, and uniform interface.
 
-The API separates client and server concerns which indicates that the clients interact with the server via HTTP requests, and the server processes these requests and sends appropriate responses.
+* The API separates client and server concerns which indicates that the clients interact with the server via HTTP requests, and the server processes these requests and sends appropriate responses.
 
-The addressability is achieved by uniquely identifying each resource in the API by a URI (Uniform Resource Identifier), which allows clients to access, manipulate, and interact with the resources. The examples are: 
-* The **CustomerCollection** resource is accessible via the URI `/api/customers/`, allowing clients to perform operations related to customers, such as creating new customers.
-* The **BookingItem** resource can be accessed at `/api/bookings/<booking:booking>/`, where `<booking:booking>` represents a specific booking identified by its booking reference. This allows clients to retrieve, modify, or delete a specific booking.
+* The addressability is achieved by uniquely identifying each resource in the API by a URI (Uniform Resource Identifier), which allows clients to access, manipulate, and interact with the resources. The examples are: 
+   - The **CustomerCollection** resource is accessible via the URI `/api/customers/`, allowing clients to perform operations related to customers, such as creating new customers.
+   - The **BookingItem** resource can be accessed at `/api/bookings/<booking:booking>/`, where `<booking:booking>` represents a specific booking identified by its booking reference. This allows clients to retrieve, modify, or delete a specific booking.
 
-In the case of a uniform interface, this API provides a consistent and predictable interface for interacting with resources, regardless of the type of resource or its state. This uniformity simplifies client-server interactions and it improves the scalability of the system. 
+* In the case of a uniform interface, this API provides a consistent and predictable interface for interacting with resources, regardless of the type of resource or its state. This uniformity simplifies client-server interactions and it improves the scalability of the system. 
 
-The API does not maintain a client state between requests, which means each request from a client must contain all the necessary information for the server to fulfill it. The API needs to be provided with the details each time it gets a request. This promotes reliability, and simplicity in the server implementation. Examples of the statelessness are: 
+* The API does not maintain a client state between requests, which means each request from a client must contain all the necessary information for the server to fulfill it. The API needs to be provided with the details each time it gets a request. This promotes reliability, and simplicity in the server implementation. Examples of the statelessness are: 
 
-* Authentication is performed on each request using API keys provided in the request headers, ensuring that the server does not rely on previous interactions to determine the client's identity or permissions.
-* Each request to modify or retrieve a resource includes all the required parameters or identifiers in the request itself, rather than relying on server-side sessions or stored states.
+   - Authentication is performed on each request using API keys provided in the request headers, ensuring that the server does not rely on previous interactions to determine the client's identity or permissions.
+   - Each request to modify or retrieve a resource includes all the required parameters or identifiers in the request itself, rather than relying on server-side sessions or stored states.
 
 ---
 
@@ -269,14 +267,30 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil2: *Write your text here*
+The authentication scheme relies on API keys and username/password credentials for authenticating users and administrators accessing the API endpoints. There are 4 categories of authentication used in the API. 
+
+* All API endpoints require the inclusion of an API key (`Hotels-Api-Key`) in the request headers for authentication.
+
+|Resource|Method|Authetication type used|
+|CustomerCollection|POST|any_admin|
+| CustomerItem | GET, ,DELETE, PUT | customer_admin |
+| RoomCollection | GET | any_admin |
+| BookingCollection | POST | new_booking_admin |
+| BookingItem | PUT | new_booking_admin |
+|BookingItem | GET, DELETE  | booking_specific_admin |
+
+     - API keys provide a secure means of authenticating and authorizing API access for clients.
+     - Requiring API keys ensures that only authorized users and administrators can interact with the API endpoints.
+     - API keys add an additional layer of security by allowing administrators to monitor and control access to the API.
+
+By implementing a combination of API key authentication and username/password authentication, the API ensures secure access to its resources while enabling fine-grained control over user and administrator permissions. 
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+||Piyumi Weebadu Arachchige|| 
 |||| 
 |||| 
 |||| 
