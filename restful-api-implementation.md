@@ -56,12 +56,12 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-| CustomerCollection  | http://localhost:3000/api/customers/  |  This resource gives the collection of customers who have reserved any room.  | POST | Yes            |
-| CustomerItem       | http://localhost:3000/api/customers/<<customer:customer>>/             |                     This resource represents a specific customer who has made a reservation. |            GET, PUT, DELETE          |       Yes      |
-| RoomCollection       | http://localhost:3000/api/rooms/<<string:country>>/<<string:city>>/             |   This resource provides information about available rooms in a specific country and city.                   |             GET         | Yes            |
-| BookingCollection       | http://localhost:3000/api/bookings/             |  This resource allows the creation of new bookings.                    |    POST                  |         Yes    |
-| BookingItem       | http://localhost:3000/api/bookings/<<booking:booking>>/             | This resource represents a specific booking made by a customer.                     | GET, PUT, DELETE                     |  Yes           |
-| ApiKeyCollection |  http://localhost:3000/api/keys/            |  This resource handles the creation of API keys for admins.                    |   POST                   |      Yes       |
+| CustomerCollection  | `http://localhost:3000/api/customers/`  |  This resource gives the collection of customers who have reserved any room.  | POST | Yes            |
+| CustomerItem       | `http://localhost:3000/api/customers/<customer:customer>/`             |                     This resource represents a specific customer who has made a reservation. |            GET, PUT, DELETE          |       Yes      |
+| RoomCollection       | `http://localhost:3000/api/rooms/<string:country>/<string:city>/`             |   This resource provides information about available rooms in a specific country and city.                   |             GET         | Yes            |
+| BookingCollection       | `http://localhost:3000/api/bookings/`            |  This resource allows the creation of new bookings.                    |    POST                  |         Yes    |
+| BookingItem       | `http://localhost:3000/api/bookings/<booking:booking>/`             | This resource represents a specific booking made by a customer.                     | GET, PUT, DELETE                     |  Yes           |
+| ApiKeyCollection |  `http://localhost:3000/api/keys/`          |  This resource handles the creation of API keys for admins.                    |   POST                   |      Yes       |
 ---
 
 ## Basic implementation
