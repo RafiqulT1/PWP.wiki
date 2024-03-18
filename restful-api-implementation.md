@@ -217,7 +217,25 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+The project has used JSON schemas to define the structure and constraints of JSON data exchanged between the API endpoints and clients. These schemas validate request payloads, ensuring that the incoming data adheres to specific rules and requirements. 
+
+1. **Booking JSON Schema**: This schema is used in `Booking` model. 
+   - The schema defines the structure for creating a new booking, requiring fields such as `customer_id`, `hotel`, `room_type`, `payment`, `check_in`, and `check_out`.
+   - Data types are chosen appropriately for each field (e.g., integer, string) based on the nature of the data it represents.
+   - Enum validation is applied to fields like `room_type` and `payment`, restricting their values to specific options (`["single", "double", "suite"]` for room types, `["debit", "credit", "cash"]` for payment methods).
+   - Format validation is used for `check_in` and `check_out` fields, ensuring they adhere to the `date` format.
+
+2. **Customer JSON Schema**: This schema is used in `Customer` model. 
+   - The schema defines the structure for creating a new customer, requiring fields such as `name`, `phone`, `mail`, and `address`.
+   - Data types are appropriately chosen for each field, such as `string` for `name` and `address`, and `integer` for `phone`.
+   - Format validation is applied to the `mail` field, enforcing the `email` format.
+
+3. **ApiKey JSON Schema**: This schema is used in `ApiKey` model. 
+   - The schema defines the structure for creating an API key, requiring fields such as `username` and `password`.
+   - Data types are chosen as `string` for both fields.
+   - No additional format or enum validation is applied, as the `username` and `password` fields are expected to be arbitrary strings.
+
+The JSON schema, ensures that each field is assigned the appropriate data type based on its expected content (e.g., string, integer, date), identifies which fields are mandatory for creating a valid payload and mark them as required in the schema, uses enums to restrict the allowed values for fields with a finite set of options, enhancing data integrity, and applies format constraints to fields like dates and email addresses to ensure consistency and correctness in data representation. 
 
 ---
 
