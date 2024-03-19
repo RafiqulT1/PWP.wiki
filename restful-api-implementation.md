@@ -283,8 +283,10 @@ The authentication scheme relies on API keys and username/password credentials f
 - API keys provide a secure means of authenticating and authorizing API access for clients.
 - Requiring API keys ensures that only authorized users and administrators can interact with the API endpoints.
 - API keys add an additional layer of security by allowing administrators to monitor and control access to the API.
+- In this case, only the admin of the hotel is allowed to make changes to the bookings of that hotel.
 
-By implementing a combination of API key authentication and username/password authentication, the API ensures secure access to its resources while enabling fine-grained control over user and administrator permissions. 
+Distribution Strategy:
+API keys will be distributed to authorized administrators upon registration or approval. In the future, the users can request API keys through a registration process where they provide necessary information and agree to terms of service. By implementing a combination of API key authentication and username/password authentication, the API ensures secure access to its resources while enabling fine-grained control over user and administrator permissions. 
 
 ---
 
