@@ -293,9 +293,9 @@ API keys will be distributed to authorized administrators upon registration or a
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
+||Rafikul|| 
+||Julius|| 
 ||Piyumi Weebadu Arachchige|| 
-|||| 
-|||| 
 |||| 
 
 
