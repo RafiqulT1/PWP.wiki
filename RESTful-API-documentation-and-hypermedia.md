@@ -177,7 +177,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+The API documentation is attached [here.](./APIdocs/bookingassistant.yml)
 
 
 ---
