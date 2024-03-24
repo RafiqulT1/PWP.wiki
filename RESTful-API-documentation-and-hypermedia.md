@@ -177,7 +177,7 @@ For all resources you must cover:
 ---
 
 
-The API documentation is attached [here.](./APIdocs/bookingassistant.yml)
+The API documentation is attached [here.](https://github.com/RafiqulT1/PWP/blob/main/APIdocs/bookingassistant.yml)
 
 
 ---
