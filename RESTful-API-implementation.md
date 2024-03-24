@@ -154,8 +154,6 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 The API adheres to the REST principles such as the client-server architecture, statelessness, addressability, and uniform interface.
 
-* The API separates client and server concerns which indicates that the clients interact with the server via HTTP requests, and the server processes these requests and sends appropriate responses.
-
 * The addressability is achieved by uniquely identifying each resource in the API by a URI (Uniform Resource Identifier), which allows clients to access, manipulate, and interact with the resources. The examples are: 
    - The **CustomerCollection** resource is accessible via the URI `/api/customers/`, allowing clients to perform operations related to customers, such as creating new customers.
    - The **BookingItem** resource can be accessed at `/api/bookings/<booking:booking>/`, where `<booking:booking>` represents a specific booking identified by its booking reference. This allows clients to retrieve, modify, or delete a specific booking.
