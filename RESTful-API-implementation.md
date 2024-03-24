@@ -194,9 +194,9 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 In this API, two URL converters are defined as `CustomerConverter` and `BookingConverter`. These converters are used to handle URL parameters related to customers and bookings, respectively. 
 
-1. The **CustomerConverter** is used for URL parameters related to customers. It converts the customer ID from the URL string to a `Customer` object by querying the database for the corresponding customer record. This converter is utilized in the route for accessing a specific customer (`CustomerItem`) via their ID in the URL. The endpoint defined for this URL is as `http://localhost:3000/api/customers/<customer:customer>/`.
+1. The **CustomerConverter** is used for URL parameters related to customers. It converts the customer ID from the URL string to a `Customer` object by querying the database for the corresponding customer record. This converter is utilized in the route for accessing a specific customer (`CustomerItem`) via their ID in the URL. The endpoint defined for this URL is as `/api/customers/<customer:customer>/`.
 
-2. The **BookingConverter** is used for URL parameters related to bookings. It converts the booking reference from the URL string to a `Booking` object by querying the database for the corresponding booking record. This converter is utilized in the route for accessing a specific booking (`BookingItem`) via its booking reference in the URL. The endpoint is, `http://localhost:3000/api/bookings/<booking:booking>/`.
+2. The **BookingConverter** is used for URL parameters related to bookings. It converts the booking reference from the URL string to a `Booking` object by querying the database for the corresponding booking record. This converter is utilized in the route for accessing a specific booking (`BookingItem`) via its booking reference in the URL. The endpoint is, `/api/bookings/<booking:booking>/`.
 
 ---
 
