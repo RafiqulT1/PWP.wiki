@@ -132,8 +132,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-| key  | String(64) | Primary Key, Not Null  | Unique identifier for the API key | Identifier, Maximum length: 64 characters  |  |
-| admin_username| String(64)| Foreign Key| Username of the associated administrator| Reference to Admin, Maximum length: 64 characters | Foreign key link with Admin.|
+| key  | String(64) | Primary Key, Not Nullable  | Unique identifier for the API key | Identifier, Maximum length: 64 characters  |  |
+| admin_username| String(64)| | Username of the associated administrator| Reference to Admin, Maximum length: 64 characters | Foreign key link with Admin.|
 
 ![ER Diagram](https://github.com/RafiqulT1/PWP/blob/main/images/ERdiagram12.jpeg)
 
