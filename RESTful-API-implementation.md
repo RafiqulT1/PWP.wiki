@@ -291,9 +291,9 @@ API keys will be distributed to authorized administrators upon registration or a
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|RESTful API Testing|Rafiqul Talukder|20h| 
-||Julius|| 
-||Piyumi Weebadu Arachchige|| 
+|Testing|Rafiqul Talukder|20h| 
+|Implementation|Julius|20h| 
+|Authentication|Piyumi Weebadu Arachchige|| 
 |||| 
 
 
