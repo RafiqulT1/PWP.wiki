@@ -292,7 +292,7 @@ API keys will be distributed to authorized administrators upon registration or a
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Testing|Rafiqul Talukder|20h| 
-|Implementation|Julius|20h| 
+|Implementation|Julius Norrena|20h| 
 |Implementation|Piyumi Weebadu Arachchige|20h| 
 
 
