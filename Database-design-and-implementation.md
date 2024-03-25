@@ -176,6 +176,6 @@ The code repository is added [here.](https://github.com/RafiqulT1/PWP/tree/main/
 |:------: |:----------:|:----------------:|
 |Database design|Piyumi Weebadu Arachchige|3h| 
 |Database implementation|Julius Norrena |6h| 
-|Database design & implementation||| 
+|Database design & implementation| Rafiqul Talukder |4h| 
 |||| 
 |||| 
