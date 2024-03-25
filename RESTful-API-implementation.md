@@ -293,7 +293,6 @@ API keys will be distributed to authorized administrators upon registration or a
 |:------: |:----------:|:----------------:|
 |Testing|Rafiqul Talukder|20h| 
 |Implementation|Julius|20h| 
-|Authentication|Piyumi Weebadu Arachchige|| 
-|||| 
+|Implementation|Piyumi Weebadu Arachchige|20h| 
 
 
