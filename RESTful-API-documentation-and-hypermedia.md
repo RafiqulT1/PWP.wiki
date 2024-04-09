@@ -186,6 +186,6 @@ The API documentation is attached [here.](https://github.com/RafiqulT1/PWP/blob/
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation |Julius Norrena|| 
-|Implementation||Piyumi| 
-|Testing||Rafiqul Talukder| 
+| Implementation | Piyumi | 16h |
+| Implementation | Julius Norrena | 16h |
+| Testing ||Rafiqul Talukder | 16h |
