@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+Diagram here
 
 ---
 ## Hypermedia implementation 
@@ -80,9 +80,6 @@ Include a state diagram of your application, with all the application states. Ea
 </ol></bloquote>
 
 </details>
-
----
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
 
 ---
 
@@ -119,10 +116,6 @@ In this section it is your responsibility that your API handles requests correct
 </bloquote>
 
 </details>
-
----
-
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on the main errors you have solved thanks to the functional tests.*
 
 ---
 
