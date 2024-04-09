@@ -122,7 +122,7 @@ In this section it is your responsibility that your API handles requests correct
 
 ---
 
-The functional tests helped in fixing errors with the hypermedia implementation, mostly related to how the hypermedia controls are defined. Other than that, issues recognized with functional testing were mostly considered in the previous deliverable already.
+The functional tests helped in fixing some minor errors with the hypermedia implementation, mostly related to how the hypermedia controls should be defined. Other than that, issues related to the basic implementation were recognized with functional testing for the most part in the previous deliverable already.
 
 ---
 ## Justification on Hypermedia Implementation
