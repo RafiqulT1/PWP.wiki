@@ -120,6 +120,8 @@ In this section it is your responsibility that your API handles requests correct
 
 </details>
 
+:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on the main errors you have solved thanks to the functional tests.*
+
 ---
 
 The functional tests helped in fixing some minor errors with the hypermedia implementation, mostly related to how the hypermedia controls should be defined. Other than that, issues related to the basic implementation were recognized with functional testing for the most part in the previous deliverable already.
