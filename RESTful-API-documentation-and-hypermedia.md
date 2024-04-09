@@ -63,6 +63,9 @@ Include a state diagram of your application, with all the application states. Ea
 
 Diagram here
 
+![Api Map](https://github.com/RafiqulT1/PWP/blob/main/images/API_map-3.jpeg)
+
+
 ---
 ## Hypermedia implementation 
 
