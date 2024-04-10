@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![Api Map](https://github.com/RafiqulT1/PWP/blob/main/images/API_map-4.jpeg)
+![Api Map](https://github.com/RafiqulT1/PWP/blob/main/images/API_map-5.jpeg)
 
 
 ---
@@ -137,7 +137,33 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-Text here
+The chosen media type for this API is Mason (Media Type: `application/mason+json`). Mason is selected because it has a very clear syntax for defining hypermedia elements and connecting them to body. This choice enables the API to include links and metadata within the response body itself, facilitating discoverability and navigation for clients.
+
+**Custom Link Relations:**
+1. `bookie:customer-details`: This custom link relation is needed to provide a link to the details of a specific customer. Having a specific relation such as `customer-details` makes it clearer for clients (for admins) to view a selected customer's details and understand the purpose of the link. 
+
+2. `bookie:add-customer`: This link relation allows clients to add a new customer to the system. Using a custom relation like `add-customer` provides a more specific and intuitive indication of the action.
+
+3. `bookie:delete-customer`: Similar to the previous relation, this custom link relation is used to delete an existing customer. It offers a clear indication of the action to be performed, enhancing the clarity of the API. The selected customer can be deleted only if the customer does not have any bookings under their profiles.
+
+4. `bookie:edit-customer`: This link relation allows clients to update the details of an existing customer. This is similar to the `add-customer` relation but the client needs to select a single customer to delete. 
+
+5. `bookie:booking-details`: This relation provides a link to the details of a specific booking. Having a specific relation such as `booking-details` improves the readability and understanding of the API. In addition to the details of the selected booking, the `booking-details` response with the other relations related to the `booking` as well. 
+
+6. `bookie:delete-booking`: This custom relation is used to delete an existing booking. Like the other delete actions, having a specific relation for deletion actions enhances the clarity and usability of the API.
+
+7. `bookie:add-booking`: This relation allows clients to add a new booking to the system. Similar to the `add-customer` relation, using a custom relation like `add-booking` provides a clear indication of the action.
+
+8. `bookie:edit-booking`: Similar to `edit-customer`, this relation enables clients to update the details of an existing booking.
+
+9. `bookie:add-apikey`: This relation allows clients to generate a new API key for authentication purposes. One API key is generated and delivered to the client as a one-time task.
+
+10. `bookie:delete-apikey`: Similar to the other delete actions, this relation is used to delete an existing API key.
+
+11. `bookie:room-avl`: This relation provides a link to available rooms in a specific city. The client can provide the parameters as query and also in headers. 
+
+**Achieving Connectedness:**
+Connectedness in the API is achieved by embedding hyperlinks and controls within the response body using the Mason media type. Each resource representation includes links to related resources and controls for performing actions such as adding, deleting, or updating entities. Clients can navigate through the API by following these links, reducing the dependency on hardcoded. Additionally, the use of custom link relations clarifies the purpose of each link, enhancing the overall usability and understandability of the API.
 
 ---
 
@@ -183,6 +209,6 @@ The API documentation is attached [here.](https://github.com/RafiqulT1/PWP/blob/
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Implementation | Piyumi Weebadu Arachchige | 20h |
+| Implementation | Piyumi Weebadu Arachchige | 25h |
 | Implementation | Julius Norrena | 20h |
 | Testing | Rafiqul Talukder | 20h |
