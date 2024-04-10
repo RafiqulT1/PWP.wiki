@@ -162,7 +162,6 @@ The chosen media type for this API is Mason (Media Type: `application/mason+json
 
 11. `bookie:room-avl`: This relation provides a link to available rooms in a specific city. The client can provide the parameters as query and also in headers. 
 
-**Achieving Connectedness:**
 Connectedness in the API is achieved by embedding hyperlinks and controls within the response body using the Mason media type. Each resource representation includes links to related resources and controls for performing actions such as adding, deleting, or updating entities. Clients can navigate through the API by following these links, reducing the dependency on hardcoded. Additionally, the use of custom link relations clarifies the purpose of each link, enhancing the overall usability and understandability of the API.
 
 ---
