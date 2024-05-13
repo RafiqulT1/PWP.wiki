@@ -59,7 +59,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 | RoomCollection       | `/api/rooms/<string:country>/<string:city>/`             |   This resource provides information about available rooms in a specific country and city.                   |             GET         | Yes            |
 | BookingCollection       | `/api/bookings/`            |  This resource allows the creation of new bookings.                    |    POST                  |         Yes    |
 | BookingItem       | `/api/bookings/<booking:booking>/`             | This resource represents a specific booking made by a customer.                     | GET, PUT, DELETE                     |  Yes           |
-| ApiKeyCollection |  `/api/keys/`          |  This resource handles the creation of API keys for admins.                    |   POST                   |      Yes       |
+| ApiKeyCollection |  `/api/keys/`          |  This resource handles the creation of API keys for admins.                    |   POST, DELETE                   |      Yes       |
 ---
 
 ## Basic implementation
@@ -272,7 +272,7 @@ The authentication scheme relies on API keys and username/password credentials f
 |Resource|Method|Authetication type used|
 |--------|-------|----------|
 |CustomerCollection|POST|any_admin|
-| CustomerItem | GET, ,DELETE, PUT | customer_admin |
+| CustomerItem | GET, ,DELETE, PUT | any_admin |
 | RoomCollection | GET | any_admin |
 | BookingCollection | POST | new_booking_admin |
 | BookingItem | PUT | new_booking_admin |
