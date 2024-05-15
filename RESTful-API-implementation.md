@@ -272,7 +272,7 @@ The authentication scheme relies on API keys and username/password credentials f
 |Resource|Method|Authetication type used|
 |--------|-------|----------|
 |CustomerCollection|POST|any_admin|
-| CustomerItem | GET, ,DELETE, PUT | any_admin |
+| CustomerItem | GET, DELETE, PUT | any_admin |
 | RoomCollection | GET | any_admin |
 | BookingCollection | POST | new_booking_admin |
 | BookingItem | PUT | new_booking_admin |
