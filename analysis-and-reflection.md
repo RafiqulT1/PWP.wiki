@@ -95,7 +95,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+At the beginning of the course, the primary definition of an API was somewhat vague to all of us. It was therefore a bit difficult to formulate the concept of our API before the first deadline. However, the advice and clarification provided in the first meeting was helpful and afterwards we managed to plan the concept of our API.
+
+The basic implementation, including the database and the resources without hypermedia, was relatively straightforward to complete. In the database and basic resource implementation, we followed the material from the corresponding exercises. These exercises provided a strong basis for completing the basic implementation.
+
+To summarize, the first three parts were 
 
 ---
 
@@ -121,8 +125,6 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
 |||| 
 |||| 
 |||| 
