@@ -178,7 +178,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-**NOT IMPLEMENTED**
+*NOT IMPLEMENTED*
 
 ---
 
@@ -198,7 +198,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-**NOT IMPLEMENTED**
+*NOT IMPLEMENTED*
 
 ---
 ## Auxiliary service implementation
@@ -232,15 +232,15 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-**NOT IMPLEMENTED**
+*NOT IMPLEMENTED*
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| X | Piyumi Weebadu Arachchige | X |
-| X | Julius Norrena | X |
-| X | Rafiqul Talukder | X |
+| Implementation | Piyumi Weebadu Arachchige | X |
+| Implementation | Julius Norrena | X |
+| Implementation | Rafiqul Talukder | X |
 
 
