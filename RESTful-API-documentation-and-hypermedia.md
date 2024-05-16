@@ -61,7 +61,7 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-![Api Map](https://github.com/RafiqulT1/PWP/blob/main/images/API_map-5.jpeg)
+![Api Map](https://github.com/RafiqulT1/PWP/blob/main/images/API_map_7.jpeg)
 
 
 ---
