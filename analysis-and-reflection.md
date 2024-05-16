@@ -53,9 +53,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
+We may
 
-
-:pencil2: *Write here your text*
+The current client is a simplified command line client, and we would have preferred to implement a graphical user interface (GUI) client with HTML and JavaScript. This is the most important area of improvement for the client. The GUI client would enable for example the visualization of available room information from a response to a GET request, dynamic generation of forms from hypermedia schemas for POST requests such as creating a new booking, and an user-friendly front-end with tabs for different client-side actions.
 
 ---
 
