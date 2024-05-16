@@ -178,7 +178,7 @@ You must provide a description of the service. You must clarify which are the go
 
 ---
 
-:pencil2: *Write your description here*
+*NOT IMPLEMENTED*
 
 ---
 
@@ -198,7 +198,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Put your diagram here*
+*NOT IMPLEMENTED*
 
 ---
 ## Auxiliary service implementation
@@ -232,7 +232,7 @@ Provide a diagram that shows how the service communicates with other parts in th
 
 ---
 
-:pencil2: *Do not need to write anything here. Implement your service*
+*NOT IMPLEMENTED*
 
 ---
 
