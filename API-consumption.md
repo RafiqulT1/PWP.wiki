@@ -239,8 +239,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Implementation | Piyumi Weebadu Arachchige | X |
-| Implementation | Julius Norrena | X |
-| Implementation | Rafiqul Talukder | X |
+| Client | Piyumi Weebadu Arachchige | X |
+| Client | Julius Norrena | X |
+| Client | Rafiqul Talukder | X |
 
 
