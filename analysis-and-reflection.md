@@ -121,7 +121,12 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+We think that the structure of the course is great overall. It can be said that a practically oriented course project combined with similarly practical exercises is probably the best learning method for this type of a course. In the beginning of the course, related theoretical aspects of web development and APIs are also considered briefly, but with enough detail to get started with the practical work. The duration of the course is one semester, which in our opinion is not necessarily a shortcoming, but not always a benefit either. The obvious benefit of the longer duration is that there is an increased amount of time to study the fundamentals required in developing an API with little previous knowledge. However, with other overlapping courses and possible work duties as well, the increased amount of time is often not utilized. In other words, more urgent tasks from other studies and work needed to be preferred at the cost of having less time for this course. This is a time management issue and not necessarily related to the content of course, but a longer duration does not necessarily seem to convert into better results in project-oriented work.
+
+Considering the beginning of the course and the work included in the first three deadlines, we would say that all students can comprehend the tasks and come up with a more or less working API at that point. However, we think that the work included in the fourth and fifth deadlines is probably where previous experience of web development would have been of great help. The hypermedia part seemed rather abstract and it resulted in big changes to the basic version of the API. It also seems that previous experience would have been helpful particularly during the later parts of the course. For example, developing a GUI client with HTML and JavaScript can not be done by anyone in a relatively short period of time without understanding their fundamentals first.
+
+The work effort required for each deadline seemed to increase gradually towards the end of course. In other words, the work was relatively easy to complete for the first, second, and third deadlines. However, the fourth and fifth deadlines required much more work not only because of the work they consisted of, but also because of the modifications that had to be made based on the feedback given in the previous meetings.
+
 ---
 
 ## Resources allocation
