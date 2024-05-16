@@ -132,6 +132,6 @@ The work effort required for each deadline seemed to increase gradually towards 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| X | Piyumi Weebadu Arachchige | X |
-| X | Julius Norrena | X |
-| X | Rafiqul Talukder | X |
+| Writing | Piyumi Weebadu Arachchige | 2h |
+| Writing | Julius Norrena | 2h |
+| Writing | Rafiqul Talukder | 2h |
