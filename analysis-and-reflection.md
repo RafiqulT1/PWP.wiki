@@ -127,6 +127,6 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+| X | Piyumi Weebadu Arachchige | X |
+| X | Julius Norrena | X |
+| X | Rafiqul Talukder | X |
