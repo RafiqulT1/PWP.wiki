@@ -149,7 +149,9 @@ The chosen media type for this API is Mason (Media Type: `application/mason+json
 
 4. `bookie:booking`: This relation allows clients to get the details of the booking. It provides a direct, comprehensible action to getting booking details in our API.
 
-5. `bookie:delete`: This custom link relation is used to delete an existing customer, booking, or API key depending on what was initially requested. It provides a clear indication about how to delete the entry in question, enhancing the clarity of the API considerably.
+5. `delete`: This custom link relation is used to delete an existing customer, booking, or API key depending on what was initially requested. It provides a clear indication about how to delete the entry in question, enhancing the clarity of the API considerably.
+
+6. `edit`: This link relation is used to edit an existing customer or booking. It provides clear details on how to edit the entry in both models. 
 
 6. `bookie:rooms-av-all`: This custom link relation is used to get information about hotel rooms. Optional query parameters described in the HrefTemplate provide possibilities to filter the rooms in different hotels based on the country, city, room type, and availability (check-in, check-out).
 
@@ -201,6 +203,6 @@ The API documentation is attached [here.](https://github.com/RafiqulT1/PWP/blob/
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Implementation | Piyumi Weebadu Arachchige | 25h |
-| Implementation | Julius Norrena | 20h |
-| Testing | Rafiqul Talukder | 20h |
+| Implementation | Piyumi Weebadu Arachchige | 35h |
+| Implementation | Julius Norrena | 30h |
+| Testing | Rafiqul Talukder | 30h |
