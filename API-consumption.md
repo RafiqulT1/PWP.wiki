@@ -59,7 +59,33 @@ You must provide a description of the application. You must clarify which are th
 </details>
 
 ---
-:pencil2: *Write here your application description*
+The client application is a command-line interface (CLI) designed to interact with a RESTful API for hotel management. It allows users to perform various operations related to customers and bookings, such as creating, editing, deleting, and retrieving customer information, as well as managing hotel bookings.
+
+The goals of the API can be listed as follows. 
+
+1. **Simplify Hotel Management:** The primary goal of the application is to simplify the management of hotel-related tasks by providing a convenient command-line interface. Users can perform CRUD (Create, Read, Update, Delete) operations on customer and booking data without needing to access the API directly.
+
+2. **Efficiency:** By automating tasks through a CLI, the application aims to improve efficiency for hotel administrators or staff members. They can quickly perform tasks such as creating new bookings, updating customer information, or deleting outdated records.
+
+3. **Integration:** The application is designed to integrate seamlessly with the RESTful API provided by the hotel management system. It utilizes API endpoints and follows API conventions to ensure compatibility and consistency in data management.
+
+The RESTful API used by the client application provides endpoints for managing customers and bookings in a hotel system. The management is threefold; customer management, booking management, and data retrieval. 
+
+1. **Customer Management:**
+   - **Create Customer:** Allows the creation of new customer records with details such as name, email, phone number, and address.
+   - **Edit Customer:** Enables updating existing customer information, including name, email, phone number, and address.
+   - **Delete Customer:** Permits the deletion of customer records from the system.
+
+2. **Booking Management:**
+   - **Create Booking:** Facilitates the creation of new bookings for hotel rooms, specifying details such as customer ID, hotel name, room type, payment method, check-in date, and check-out date.
+   - **Edit Booking:** Allows modifications to existing booking details, including customer ID, hotel name, room type, payment method, check-in date, and check-out date.
+   - **Delete Booking:** Enables the deletion of booking records from the system.
+
+3. **Data Retrieval:**
+   - **Get Customer:** Retrieves detailed information about a specific customer based on their ID.
+   - **Get Booking:** Retrieves detailed information about a specific booking based on its reference ID.
+
+Overall, the RESTful API provides comprehensive functionality for managing customer and booking data within a hotel system. The client application leverages this API to offer a user-friendly interface for performing these operations efficiently.
 
 ---
 
