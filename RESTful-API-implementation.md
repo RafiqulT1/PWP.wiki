@@ -56,7 +56,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 | CustomerCollection  | `/api/customers/`  |  This resource gives the collection of customers who have reserved any room.  | POST | Yes            |
 | CustomerItem       | `/api/customers/<customer:customer>/`             |                     This resource represents a specific customer who has made a reservation. |            GET, PUT, DELETE          |       Yes      |
-| RoomCollection       | `/api/rooms/`             |   This resource provides information about available rooms in a specific country and city.                   |             GET         | Yes            |
+| RoomCollection       | `/api/rooms/`             |   This resource provides information about available rooms.                   |             GET         | Yes            |
 | BookingCollection       | `/api/bookings/`            |  This resource allows the creation of new bookings.                    |    POST                  |         Yes    |
 | BookingItem       | `/api/bookings/<booking:booking>/`             | This resource represents a specific booking made by a customer.                     | GET, PUT, DELETE                     |  Yes           |
 | ApiKeyCollection |  `/api/keys/`          |  This resource handles the creation of API keys for admins.                    |   POST, DELETE                   |      Yes       |
