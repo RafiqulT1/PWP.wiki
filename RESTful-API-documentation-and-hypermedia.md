@@ -147,11 +147,11 @@ The chosen media type for this API is Mason (Media Type: `application/mason+json
 
 3. `bookie:add-booking`: This relation allows clients to add a new booking to the system. Similar to the `add-customer` relation, using a custom relation like `add-booking` provides a clear description of the action.
 
-4. 'bookie:booking`: This relation allows clients to get the details of the booking. It provides a direct, comprehensible action to getting booking details in our API.
+4. `bookie:booking`: This relation allows clients to get the details of the booking. It provides a direct, comprehensible action to getting booking details in our API.
 
 5. `bookie:delete`: This custom link relation is used to delete an existing customer, booking, or API key depending on what was initially requested. It provides a clear indication about how to delete the entry in question, enhancing the clarity of the API considerably.
 
-6. `bookie:rooms-av-all`: This custom link relation is used to get information about hotel rooms. Query parameters described in the HrefTemplate provide possibilities to filter the rooms and their availability based on country, city, room type, check-in date, and check-out date.
+6. `bookie:rooms-av-all`: This custom link relation is used to get information about hotel rooms. Optional query parameters described in the HrefTemplate provide possibilities to filter the rooms in different hotels based on the country, city, room type, and availability (check-in, check-out).
 
 9. `bookie:add-apikey`: This custom link relation is used to generate a new API key for authentication purposes at the beginning of utilizing the API. The plaintext version of the generated API key is returned in the response headers only once.
 
