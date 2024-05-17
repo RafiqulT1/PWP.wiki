@@ -84,6 +84,7 @@ The RESTful API used by the client application provides endpoints for managing c
 3. **Data Retrieval:**
    - **Get Customer:** Retrieves detailed information about a specific customer based on their ID.
    - **Get Booking:** Retrieves detailed information about a specific booking based on its reference ID.
+   - **Get Rooms:** Retrieves detailed information about all the available rooms in all the hotels. 
 
 Overall, the RESTful API provides comprehensive functionality for managing customer and booking data within a hotel system. The client application leverages this API to offer a user-friendly interface for performing these operations efficiently.
 
