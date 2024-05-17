@@ -265,9 +265,9 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-The authentication scheme relies on API keys and username/password credentials for authenticating users and administrators accessing the API endpoints. There are 4 categories of authentication used in the API. 
+The authentication scheme relies on API keys and username/password credentials for authenticating users and administrators accessing the API endpoints. There are three categories of authentication used in the API.
 
-* All API endpoints require the inclusion of an API key (`Hotels-Api-Key`) in the request headers for authentication.
+* All API endpoints require the inclusion of an API key (`Hotels-Api-Key`) in the request headers for authentication. In addition, the user name of the admin corresponding to the given API key needs to be provided as a request header (Admin-User-Name).
 
 |Resource|Method|Authetication type used|
 |--------|-------|----------|
