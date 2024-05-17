@@ -146,7 +146,9 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-The client works in the command line in this phase. 
+The client works in the command line in this phase. Below image shows the functionality of the client. 
+
+![client](https://github.com/RafiqulT1/PWP/blob/main/images/client1.JPG)
 
 ---
 
@@ -199,7 +201,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+The source code of the client is shown [here](https://github.com/RafiqulT1/PWP/blob/main/api/client.py).
 
 ---
 
