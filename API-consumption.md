@@ -107,7 +107,25 @@ Provide a use case diagram of your application. For each case, specify which is 
 ---
 
 
-:pencil2: *Draw your diagram here including a discussion of use cases*
+Certainly! Here's a brief discussion of the use cases depicted in the diagram:
+
+1. **Create Customer**: This use case represents the functionality for creating a new customer in the system. The client application interacts with the API endpoint `/api/bookie:add-customer` to send the necessary data for creating a customer.
+
+2. **Edit Customer**: Users can edit existing customer details using this functionality. The client application communicates with the API endpoint `/api/bookie:add-customer/{customer_id}` to update the information associated with a specific customer.
+
+3. **Delete Customer**: This use case allows users to delete a customer from the system. The client application sends a request to the API endpoint `/api/bookie:add-customer/{customer_id}` to remove the customer record.
+
+4. **Create Booking**: Users can create new bookings for customers using this functionality. The client application interacts with the API endpoint `/api/bookie:add-booking` to add a new booking.
+
+5. **Edit Booking**: Users can edit existing booking details such as customer, hotel, room type, etc. The client application communicates with the API endpoint `/api/bookie:add-booking/{booking_ref}` to update the booking information.
+
+6. **Delete Booking**: This use case allows users to delete a booking from the system. The client application sends a request to the API endpoint `/api/bookie:add-booking/{booking_ref}` to remove the booking record.
+
+7. **Get Customer**: Users can retrieve details of a specific customer using this functionality. The client application interacts with the API endpoint `/api/bookie:add-customer/{customer_id}` to fetch customer information.
+
+8. **Get Booking**: Users can retrieve details of a specific booking using this functionality. The client application communicates with the API endpoint `/api/bookie:add-booking/{booking_ref}` to fetch booking information.
+
+9. **Get Rooms**: This use case represents the functionality to retrieve information about available rooms. The client application interacts with the API endpoint `/api/bookie:rooms-av-all` to fetch the list of available rooms in the system.
 
 ---
 
