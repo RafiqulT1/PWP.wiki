@@ -287,8 +287,8 @@ Provide a diagram that shows how the service communicates with other parts in th
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| Client | Piyumi Weebadu Arachchige | X |
-| Client | Julius Norrena | X |
-| Client | Rafiqul Talukder | X |
+| Client | Piyumi Weebadu Arachchige | 15 h |
+| Client | Julius Norrena | 15 h |
+| Testing client | Rafiqul Talukder | 15 h |
 
 
