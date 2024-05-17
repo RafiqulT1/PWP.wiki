@@ -106,8 +106,9 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 ---
 
+A simple use case diagram is shown in below figure. 
 
-Certainly! Here's a brief discussion of the use cases depicted in the diagram:
+![use case](https://github.com/RafiqulT1/PWP/blob/main/images/usecase-1.png)
 
 1. **Create Customer**: This use case represents the functionality for creating a new customer in the system. The client application interacts with the API endpoint `/api/bookie:add-customer` to send the necessary data for creating a customer.
 
