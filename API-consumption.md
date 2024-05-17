@@ -146,7 +146,7 @@ Draw a diagram of the client layout. Students can use any software they want to 
 
 ---
 
-:pencil2: *Add your diagrams here*
+The client works in the command line in this phase. 
 
 ---
 
